@@ -1,0 +1,18 @@
+{
+  "title": "Alex Quantum | Digital Architect",
+  "description": "Futuristic portfolio showcasing cutting-edge digital solutions",
+  "url": "https://your-site.netlify.app",
+  "personal": {
+    "name": "Alex Quantum",
+    "title": "Digital Architect & Futurist",
+    "email": "hello@alexquantum.dev",
+    "location": "Earth • Solar System • Milky Way",
+    "bio": "I bridge the gap between cutting-edge technology and human-centered design, creating digital solutions that shape tomorrow."
+  },
+  "social": {
+    "github": "https://github.com/yourusername",
+    "linkedin": "https://linkedin.com/in/yourusername",
+    "twitter": "https://twitter.com/yourusername",
+    "portfolio": "https://your-portfolio.com"
+  }
+}

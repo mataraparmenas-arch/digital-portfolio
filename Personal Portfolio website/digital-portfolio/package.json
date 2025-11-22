@@ -1,0 +1,19 @@
+{
+  "name": "quantum-portfolio",
+  "version": "1.0.0",
+  "description": "Futuristic interactive portfolio website",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 3000",
+    "build": "echo 'No build process needed'"
+  },
+  "keywords": [
+    "portfolio",
+    "futuristic",
+    "interactive",
+    "three.js",
+    "cyberpunk"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "hero": {
+    "title": "DIGITAL ARCHITECT & FUTURIST",
+    "subtitle": "Crafting immersive digital experiences at the intersection of artificial intelligence, blockchain technology, and quantum computing.",
+    "badge": "AVAILABLE FOR QUANTUM PROJECTS"
+  },
+  "stats": [
+    { "number": 50, "label": "Projects" },
+    { "number": 5, "label": "Years" },
+    { "number": 99, "label": "Satisfaction" }
+  ]
+}

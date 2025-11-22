@@ -1,0 +1,90 @@
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    create: 'Create {{collection}} "{{slug}}"'
+    update: 'Update {{collection}} "{{slug}}"'
+    delete: 'Delete {{collection}} "{{slug}}"'
+    uploadMedia: '[skip ci] Upload "{{path}}"'
+    deleteMedia: '[skip ci] Delete "{{path}}"'
+
+media_folder: "assets/images/uploads"
+public_folder: "/assets/images/uploads"
+
+collections:
+  - name: "site_config"
+    label: "Site Configuration"
+    files:
+      - name: "site_data"
+        label: "Site Data"
+        file: "_data/site.json"
+        fields:
+          - { label: "Site Title", name: "title", widget: "string" }
+          - { label: "Site Description", name: "description", widget: "text" }
+          - { label: "Site URL", name: "url", widget: "string" }
+          - label: "Personal Information"
+            name: "personal"
+            widget: "object"
+            fields:
+              - { label: "Full Name", name: "name", widget: "string" }
+              - { label: "Job Title", name: "title", widget: "string" }
+              - { label: "Email", name: "email", widget: "string" }
+              - { label: "Location", name: "location", widget: "string" }
+              - { label: "Bio", name: "bio", widget: "markdown" }
+          - label: "Social Links"
+            name: "social"
+            widget: "object"
+            fields:
+              - { label: "GitHub", name: "github", widget: "string", required: false }
+              - { label: "LinkedIn", name: "linkedin", widget: "string", required: false }
+              - { label: "Twitter", name: "twitter", widget: "string", required: false }
+              - { label: "Portfolio", name: "portfolio", widget: "string", required: false }
+
+  - name: "pages"
+    label: "Pages"
+    files:
+      - name: "home"
+        label: "Home Page"
+        file: "_data/home.json"
+        fields:
+          - label: "Hero Section"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Subtitle", name: "subtitle", widget: "text" }
+              - { label: "Badge Text", name: "badge", widget: "string" }
+          - label: "Statistics"
+            name: "stats"
+            widget: "list"
+            fields:
+              - { label: "Number", name: "number", widget: "number" }
+              - { label: "Label", name: "label", widget: "string" }
+
+  - name: "projects"
+    label: "Projects"
+    folder: "_data/projects"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Project Title", name: "title", widget: "string" }
+      - { label: "Short Description", name: "description", widget: "text" }
+      - { label: "Full Description", name: "content", widget: "markdown" }
+      - { label: "Project Category", name: "category", widget: "select", options: ["AI", "Web3", "VR", "Web Development", "Mobile"] }
+      - { label: "Technologies", name: "technologies", widget: "list" }
+      - { label: "Project URL", name: "url", widget: "string", required: false }
+      - { label: "GitHub URL", name: "github", widget: "string", required: false }
+      - { label: "Featured Image", name: "image", widget: "image", required: false }
+      - { label: "Featured", name: "featured", widget: "boolean", default: false }
+      - { label: "Completion Date", name: "date", widget: "datetime" }
+
+  - name: "skills"
+    label: "Skills"
+    folder: "_data/skills"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Skill Name", name: "name", widget: "string" }
+      - { label: "Category", name: "category", widget: "select", options: ["Frontend", "Backend", "Tools", "Design", "Other"] }
+      - { label: "Proficiency Level", name: "level", widget: "number", min: 1, max: 100 }
+      - { label: "Icon Class", name: "icon", widget: "string" }
